@@ -12,15 +12,15 @@ A modern, fully responsive landing page for a small-group tour company based in 
 - **Fully responsive design** — optimized for desktop, tablet, and mobile
 - **Mobile-first navigation** — hamburger menu with smooth open/close
 - **Interactive FAQ accordion** — accessible with ARIA attributes
-- **Smart enquiry form** — tour pre-selection via buttons, honeypot spam protection, success/error states
-- **SEO optimized** — semantic HTML5, meta tags, Open Graph, and JSON-LD structured data (LocalBusiness + TouristTrip schema)
-- **Performance-minded** — lazy-loaded images, preconnected fonts, optimized assets
-- **Accessibility** — ARIA labels, keyboard-friendly controls, alt texts
+- **Smart enquiry form** — tour pre-selection buttons, honeypot spam protection, success/error states
+- **SEO optimized** — semantic HTML5, meta tags, Open Graph, JSON-LD structured data (LocalBusiness + TouristTrip), robots.txt and sitemap.xml included
+- **Performance-minded** — lazy-loaded images, preconnected fonts
+- **Accessibility** — ARIA labels, keyboard-friendly controls, alt texts, reduced-motion support
 
 ## 🛠️ Tech Stack
 
 | Technology | Purpose |
-| --- | --- |
+|---|---|
 | HTML5 | Structure & semantic markup |
 | CSS3 | Styling, layout (Flexbox/Grid), animations |
 | JavaScript (vanilla) | Interactivity — menu, accordion, form handling |
@@ -28,22 +28,24 @@ A modern, fully responsive landing page for a small-group tour company based in 
 
 ## 📁 Project Structure
 
-```javascript
+```
 sicily-tours/
 ├── index.html      # Main landing page
 ├── style.css       # All styles & responsive rules
 ├── script.js       # Menu, accordion & form logic
-└── images/         # Optimized WebP images
+├── favicon.svg     # Site icon
+├── robots.txt      # Search engine rules
+├── sitemap.xml     # SEO sitemap
+├── images/         # Optimized WebP images
+└── .gitignore
 ```
 
 ## 🚀 Getting Started
 
 1. Clone the repository:
-
-```bash
+   ```bash
    git clone https://github.com/YOUR_USERNAME/sicily-tours.git
-```
-
+   ```
 2. Open `index.html` in your browser — no build step needed!
 
 Or deploy instantly for free on [GitHub Pages](https://pages.github.com/), [Netlify](https://www.netlify.com/) or [Vercel](https://vercel.com/).
@@ -51,20 +53,19 @@ Or deploy instantly for free on [GitHub Pages](https://pages.github.com/), [Netl
 ## 📸 Screenshots
 
 | Desktop | Mobile |
-| --- | --- |
+|---|---|
 | *(add screenshot)* | *(add screenshot)* |
 
 ## 💡 What I Learned
 
 - Building responsive layouts with CSS Grid and Flexbox
 - Implementing accessible interactive components (accordion, mobile menu)
-- Structured data for SEO (JSON-LD schema.org)
+- Structured data for SEO (JSON-LD schema.org), robots.txt and sitemaps
 - Form UX: validation states, honeypot anti-spam, and graceful error handling
 
 ## 📬 Contact
 
 Built by **Isra Jrad** — web developer.
-
 - GitHub: [@YOUR_USERNAME](https://github.com/YOUR_USERNAME)
 
 ---
