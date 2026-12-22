@@ -1786,3 +1786,15 @@ button:focus-visible {
   outline: 2px solid var(--text);
   outline-offset: 2px;
 }
+
+/* Complete desktop navigation and small-screen button layout. */
+section[id] { scroll-margin-top: 6rem; }
+@media (min-width: 1024px) {
+  .nav-desktop { display: flex; }
+  .nav-toggle { display: none; }
+}
+@media (max-width: 767px) {
+  .header-inner > .btn { padding: 0.7rem 1rem; font-size: 0.8rem; white-space: nowrap; }
+  .form-footer { flex-direction: column; align-items: stretch; }
+  .contact-chat { overflow-wrap: anywhere; }
+}

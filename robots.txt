@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://sicilytours.example.com/sitemap.xml
+Sitemap: https://jradissraa2008.github.io/Sicily-Tours-landing-page/sitemap.xml
