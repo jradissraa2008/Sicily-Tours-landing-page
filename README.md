@@ -66,7 +66,9 @@ Or deploy instantly for free on [GitHub Pages](https://pages.github.com/), [Netl
 ## 📬 Contact
 
 Built by **Isra Jrad** — web developer.
-- GitHub: [@YOUR_USERNAME](https://github.com/YOUR_USERNAME)
+- GitHub: [@jradissraa2008](https://github.com/YOUR_USERNAME)
+- <img width="960" height="600" alt="image" src="https://github.com/user-attachments/assets/d2a432a7-7dd3-4415-9256-e150509d2c08" />
+
 
 ---
 
